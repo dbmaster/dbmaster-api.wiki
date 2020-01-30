@@ -52,3 +52,9 @@ RETURN job
           @GET
           Response getCustomFields(@QueryParam("exclude") String exclude);
 RETURN customFields
+
+Sample call using curl
+
+curl "http://127.0.0.1:7771/api/projects/PROJECT_NAME/connections" -H "x-api-key:API_KEY"
+
+http://127.0.0.1:7771/api/projects/PROJECT_NAME/connections?exclude=ServerInfo
